@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Daftar Pengaduan</title>
+</head>
+<body>
+
+<h1>Daftar Pengaduan</h1>
+
+<% reports.forEach(report => { %>
+
+    <hr>
+
+    <h3><%= report.title %></h3>
+
+    <p><%= report.description %></p>
+
+    <p>Lokasi: <%= report.location %></p>
+
+    <p>Status: <%= report.status %></p>
+
+<% }) %>
+
+<br>
+<a href="/dashboard">Kembali ke Dashboard</a>
+
+</body>
+</html>

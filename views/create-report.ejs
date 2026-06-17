@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Buat Pengaduan</title>
+</head>
+<body>
+
+<h1>Buat Pengaduan</h1>
+
+<form method="POST" action="/report/create" enctype="multipart/form-data">
+
+    <input
+        type="text"
+        name="title"
+        placeholder="Judul Pengaduan"
+        required
+    >
+
+    <br><br>
+
+    <textarea
+        name="description"
+        placeholder="Deskripsi"
+        rows="5"
+        cols="40"
+        required
+    ></textarea>
+
+    <br><br>
+
+    <input
+        type="text"
+        name="location"
+        placeholder="Lokasi"
+        required
+    >
+
+    <br><br>
+    <input type="file" name="photo">
+
+<br><br>
+
+    <button type="submit">
+        Kirim Pengaduan
+    </button>
+
+</form>
+
+</body>
+</html>
